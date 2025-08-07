@@ -8,16 +8,15 @@ You can call it DORI!
 
 This repository is an ongoing work in progress.
 
----
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Home.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Home.png" width="750">
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Chat.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Chat.png" width="750">
 </p>
 
 # AI Agents
