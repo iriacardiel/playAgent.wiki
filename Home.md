@@ -119,7 +119,7 @@ For each inference, the message history is provided to the LLM with:
 - Outputs from external tools invoked during the interaction (_Tool Messages_)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_SysPrompt_Example.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_SysPrompt_example.png" width="500">
 </p>
 
 In this version, memory is limited by the model's context window. Exceeding this limit leads to higher GPU memory consumption and increased inference latency. 
