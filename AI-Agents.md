@@ -1,5 +1,7 @@
 # AI Agents & LLMs
 
+
+***
 AI Agents differ from LLMs in their ability to have persistence and agency. 
 
 **Persistence (Memory)**
@@ -22,7 +24,7 @@ The tools available to the assistant will be mentioned throughout the document, 
 
 # General Architecture
 
-We refer to the **end-to-end** implementation of the **Agent System** (backend) integrated with a **chat-type user interface** (frontend) as an **AI assistant**.
+> We refer to an AI Assistant as the **end-to-end** implementation of the **Agent System** (backend) integrated with a **chat-type user interface** (frontend).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture_logos.png" width="500">
@@ -51,7 +53,7 @@ The selected model should offer capabilities such as:
 - **Instruct mode**: the model has been fine-tuned to reliably follow explicit instructions. This makes it particularly suitable for tasks where the model is expected to act as a helpful and obedient assistant, beyond simply continuing text in a free-form manner.
 - **Local deployment** via the Ollama server (self-hosted): allows the model to be run on your own servers, ensuring total control over the data and the execution environment.
 
-_**Recomendations**:  Mistral-Small-3.2-24B-Instruct-2506 (Mistral AI) / gpt-oss:20b_ (Open AI open-source model compatible with Ollama (released 06/08/2025)
+> _**Recomendations**:  Mistral-Small-3.2-24B-Instruct-2506 (Mistral AI) / gpt-oss:20b_ (Open AI open-source model compatible with Ollama (released 06/08/2025)
 
 To facilitate interaction with the LLM, the **LangChain** library has been used, which provides a modular and scalable architecture. This allows for the **standardization of message typing**, the **construction of the System Prompt**, and **integration with the Ollama server**, facilitating the future incorporation of other models or services.
 
@@ -178,4 +180,3 @@ This application offers a chat interface compatible with any LangGraph server th
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Chat.png" width="750">
 </p>
-
