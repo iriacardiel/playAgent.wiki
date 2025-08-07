@@ -25,12 +25,14 @@ The tools available to the assistant will be mentioned throughout the document, 
 We refer to the **end-to-end** implementation of the **Agent System** (backend) integrated with a **chat-type user interface** (frontend) as an **AI assistant**.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture_logos.png" width="500">
 </p>
 
 The **user** interacts with the assistant through the solution's **frontend**, a chat interface that allows messages to be exchanged using **natural language** (both written text or speech).
 
 The Agent System represents the **backend** of the solution, consisting of the **LLM with access to tools and memory**. Through the tools, the system acquires _agency_ and the ability to connect to **external services**. Through memory, the system acquires _persistence _ to be able to carry out a complete conversational experience. 
+
+The frameworks and libraries required to build the Agent will be detailed in the following sections, where we will go deeper into the backend and frontend architectures.
 
 # Backend
 
