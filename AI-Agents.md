@@ -42,12 +42,13 @@ The following describes the main modules that characterize the assistant's backe
 
 The **core of the Agent is an LLM**, which receives both the conversational context and the system instructions (System Prompt) to generate its responses.
 
-The Agent might use a **open-source LLMs** with local inference with Ollama, eliminating dependence on cloud solutions.
-Additionally, it is possible to use other **propietary models** via API, by configuring the corresponding API Keys (like OpenAI).
+The Agent is prepared to use **open-source LLMs** with local inference with Ollama, eliminating dependence on cloud solutions.
+Although it is possible to use other **propietary models** via API, by configuring the corresponding API Keys.
 
 The selected model should offer capabilities such as:
 
-- **Tool calling**: allows the model to invoke tools in a controlled - Instruct mode: the model has been fine-tuned to reliably follow explicit instructions. This makes it particularly suitable for tasks where the model is expected to act as a helpful and obedient assistant, beyond simply continuing text in a free-form manner.
+- **Tool calling**: allows the model to invoke tools in a controlled manner.
+- **Instruct mode**: the model has been fine-tuned to reliably follow explicit instructions. This makes it particularly suitable for tasks where the model is expected to act as a helpful and obedient assistant, beyond simply continuing text in a free-form manner.
 - **Local deployment** via the Ollama server (self-hosted): allows the model to be run on your own servers, ensuring total control over the data and the execution environment.
 
 _**Recomendations**:  Mistral-Small-3.2-24B-Instruct-2506 (Mistral AI) / gpt-oss:20b_ (Open AI open-source model compatible with Ollama (released 06/08/2025)
