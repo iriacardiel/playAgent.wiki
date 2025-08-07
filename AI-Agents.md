@@ -108,6 +108,14 @@ Currently, no long-term memory has been incorporated to allow the conversation d
 
 It should be noted that, although the system does not automatically remember past conversations, it is possible to retrieve previous threads that have been left unfinished. This allows the user to resume a previous conversation, although each thread is still limited by the model's context window.
 
+**Agent Memory Notes**
+
+This section contains notes and resources related to the agent's memory system, including its architecture, design, and implementation details.
+
+- [Agent Memory.pdf](<https://github.com/iriacardiel/playAgent/blob/main/media/Agent Memory.pdf>)
+- [Agent Memory.pptx](<https://github.com/iriacardiel/playAgent/blob/main/media/Agent Memory.pptx>)
+- [DrawIO](https://app.diagrams.net/#G1Th2fe_mDnsKn49gxp0HKeYTBQrXzjUQT#%7B%22pageId%22%3A%2250LRqIvkJEDwD7JDsqcG%22%7D)
+
 ## Implementing the Agent with LangGraph
 
 The **LangGraph framework** facilitates the **integration of LLMs, tools, and memory**, as well as information flows.
