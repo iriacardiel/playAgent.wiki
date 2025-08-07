@@ -80,6 +80,14 @@ The LLM is capable of **invoking tools** to generate more **accurate and relevan
 
 During system initialization, the **available tools are explicitly linked to the LLM**. At a high level, the LangChain library allows these tools to be registered as a list of functions. To do this, simply define each function by specifying the **explicit typing of its arguments and outputs and a descriptive documentation string** (docstring). With this information, LangChain automatically builds a **metadata dictionary** for each tool, describing its interface and functionality.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_example.png" width="500">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_SysPrompt_example.png" width="500">
+</p>
+
 The details of the available tools will be **dynamically inserted into the System Prompt** received by the LLM, providing it with all the information necessary to invoke them correctly. When the LLM decides to use a tool, it generates a special message with empty content, but with structured metadata indicating the tool to be used and with what arguments.
 
 The agent system is responsible for:
@@ -89,6 +97,7 @@ The agent system is responsible for:
 3. **Returning the result of the execution** to the model in the form of a new message.
 
 Once the LLM receives the result, it uses it to generate a new inference. 
+
 
 ### Memory
 
