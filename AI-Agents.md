@@ -148,4 +148,12 @@ If a tool call is required, it is routed to the tool_node; otherwise, the respon
 
 # Frontend
 
+**LangGraph [Agent Chat UI](https://github.com/langchain-ai/agent-chat-ui.git)**, an application based on **React and Next.js** designed specifically to integrate with LangGraph servers, was used to develop the application's frontend.
 
+The integration with LangGraph is achieved through:
+
+- **LangGraph SDK** facilitates communication through the API.
+- **LangGraph Next.js API Passthrough** acts as a proxy for requests.
+- **LangChain Core**, used for message handling and management.
+
+This application offers a chat interface compatible with any LangGraph server that maintains a `messages` key in its state. It is a pre-built solution for creating chat interfaces with LangGraph agents, rather than a custom implementation from scratch.
