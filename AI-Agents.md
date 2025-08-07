@@ -50,7 +50,7 @@ The selected model should offer capabilities such as:
 - **Tool calling**: allows the model to invoke tools in a controlled - Instruct mode: the model has been fine-tuned to reliably follow explicit instructions. This makes it particularly suitable for tasks where the model is expected to act as a helpful and obedient assistant, beyond simply continuing text in a free-form manner.
 - **Local deployment** via the Ollama server (self-hosted): allows the model to be run on your own servers, ensuring total control over the data and the execution environment.
 
-_**Recomendations**:  Mistral-Small-3.2-24B-Instruct-2506_
+_**Recomendations**:  Mistral-Small-3.2-24B-Instruct-2506 (Mistral AI) / gpt-oss:20b_ (Open AI open-source model compatible with Ollama (released 06/08/2025)
 
 To facilitate interaction with the LLM, the **LangChain** library has been used, which provides a modular and scalable architecture. This allows for the **standardization of message typing**, the **construction of the System Prompt**, and **integration with the Ollama server**, facilitating the future incorporation of other models or services.
 
