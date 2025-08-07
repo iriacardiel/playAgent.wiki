@@ -10,11 +10,13 @@ This repository is an ongoing work in progress.
 
 ---
 
-![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/DORI_Home.png)
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/blob/main/media/DORI_Home.png">
+</p>
 ---
-
-![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/DORI_Chat.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/blob/main/media/DORI_Chat.png">
+</p>
 ---
 
 # AI Agents vs. LLMs
@@ -40,14 +42,10 @@ The tools available to the assistant will be mentioned throughout the document, 
 # What is an Assitant?
 
 We refer to the end-to-end implementation of the Agent System (backend) integrated with a chat-type user interface (frontend) as an AI assistant.
-500
-<img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="500">
-750
-<img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="750">
-1000
-<img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="1000">
 
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" height="750">
+</p>
 
 The user interacts with the assistant through the solution's frontend, a chat interface that allows messages to be exchanged using natural language (both written text and voice).
 The Agent System represents the backend of the solution, consisting of the LLM with access to tools and memory. Through the tools, the system acquires “agency” and the ability to connect to external services. Through memory, the system acquires persistence to be able to carry out a complete conversational experience. 
