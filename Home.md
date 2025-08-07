@@ -44,7 +44,7 @@ The tools available to the assistant will be mentioned throughout the document, 
 We refer to the end-to-end implementation of the Agent System (backend) integrated with a chat-type user interface (frontend) as an AI assistant.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="750">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" width="500">
 </p>
 
 The user interacts with the assistant through the solution's frontend, a chat interface that allows messages to be exchanged using natural language (both written text and voice).
