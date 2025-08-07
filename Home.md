@@ -35,14 +35,13 @@ In future iterations, work is being done on implementing a “long-term” memor
 
 The assistant must have the agency to execute tools. This is possible thanks to the ability of LLMs to return structured outputs, containing the tool they wish to execute and with which arguments. This is then parsed to handle the execution and return the result back to the LLM.
 
-# What is an Assitant?
 The tools available to the assistant will be mentioned throughout the document, although for more details, please refer to the “Tools” appendix.
 
 # What is an Assitant?
 
 We refer to the end-to-end implementation of the Agent System (backend) integrated with a chat-type user interface (frontend) as an AI assistant.
 
-<img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" alt="Agent_Architecture" style="height: 10px;">
+<img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture.png" alt="Agent_Architecture" style="height: 50%;">
 
 
 The user interacts with the assistant through the solution's frontend, a chat interface that allows messages to be exchanged using natural language (both written text and voice).
