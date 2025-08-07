@@ -106,11 +106,9 @@ Currently, no long-term memory has been incorporated to allow the conversation d
 
 It should be noted that, although the system does not automatically remember past conversations, it is possible to retrieve previous threads that have been left unfinished. This allows the user to resume a previous conversation, although each thread is still limited by the model's context window.
 
-## Implementing the Agent with LangGraph: 
+## Implementing the Agent with LangGraph
 
 The **LangGraph framework** facilitates the **integration of LLMs, tools, and memory**, as well as information flows.
-
-
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/langgraph-logo.png" width="200">
@@ -124,13 +122,13 @@ The agent is constructed as a graph, with nodes through which the information co
 
 The graph begins at the **START Node**, where all new messages from the user (or other agents) enter. The first node is the **LLM Node**, where inference is performed with the LLM. If tool calls are required, they are routed to the **Tool Node** where they will be executed and their results returned to the **LLM Node**. When there are no more tool calls to execute, the graph exits through the **END Node**, which returns the messages to the front end. At all times, the nodes have access to the **Agent State**, with the necessary variables (for example: the list of messages).
 
-## Agent State
+### Agent State
 
 One of LangGraph's key features is state management, which persists throughout the conversation. State is essential for storing variables needed to build short-term memory, retrieve tool results, control flow, and more. Its content is configurable, although it must include the message list as a base. The graph nodes have access to this state at all times. 
 
 Each time the graph is invoked, new messages update the state, serving as the agent's short-term memory.
 
-## Nodes
+### Nodes
 
 The graph consists of two nodes: an assistant node (LLM_node) and a tool node (tool_node).
 
