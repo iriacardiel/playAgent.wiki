@@ -30,7 +30,7 @@ We refer to the **end-to-end** implementation of the **Agent System** (backend) 
 
 The **user** interacts with the assistant through the solution's **frontend**, a chat interface that allows messages to be exchanged using **natural language** (both written text or speech).
 
-The Agent System represents the **backend** of the solution, consisting of the **LLM with access to tools and memory**. Through the tools, the system acquires _agency_ and the ability to connect to **external services**. Through memory, the system acquires _persistence _ to be able to carry out a complete conversational experience. 
+The Agent System represents the **backend** of the solution, consisting of the **LLM with access to tools and memory**. Through the tools, the system acquires _agency_ and the ability to connect to **external services**. Through memory, the system acquires _persistence_, to be able to carry out a complete conversational experience. 
 
 The frameworks and libraries required to build the Agent will be detailed in the following sections, where we will go deeper into the backend and frontend architectures.
 
