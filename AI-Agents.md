@@ -159,3 +159,14 @@ The integration with LangGraph is achieved through:
 - **LangChain Core**, used for message handling and management.
 
 This application offers a chat interface compatible with any LangGraph server that maintains a `messages` key in its state. It is a pre-built solution for creating chat interfaces with LangGraph agents, rather than a custom implementation from scratch.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Home.png" width="750">
+</p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Chat.png" width="750">
+</p>
+
