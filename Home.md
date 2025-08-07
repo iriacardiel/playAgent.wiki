@@ -78,17 +78,27 @@ To facilitate interaction with the LLM, the **LangChain** library has been used,
 
 The LLM is capable of **invoking tools** to generate more **accurate and relevant responses** based on user requests. These tools can include **custom functions, external services, or any component that extends the model's capabilities** beyond pure text generation.
 
-During system initialization, the **available tools are explicitly linked to the LLM**. At a high level, the LangChain library allows these tools to be registered as a list of functions. To do this, simply define each function by specifying the **explicit typing of its arguments and outputs and a descriptive documentation string** (docstring). With this information, LangChain automatically builds a **metadata dictionary** for each tool, describing its interface and functionality.
+During system initialization, the **available tools are explicitly linked to the LLM**. At a high level, the LangChain library allows these tools to be registered as a list of functions. To do this, simply define each function by specifying the **explicit typing of its arguments and outputs and a descriptive documentation string** (docstring). 
+
+
+With this information, LangChain automatically builds a **metadata dictionary** for each tool, describing its interface and functionality.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_example.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Definition.png" width="500">
 </p>
 
+With this information, LangChain automatically builds a **metadata dictionary** for each tool, describing its interface and functionality.
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_SysPrompt_example.png" width="500">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Dictionary.png" width="500">
 </p>
+
 
 The details of the available tools will be **dynamically inserted into the System Prompt** received by the LLM, providing it with all the information necessary to invoke them correctly. When the LLM decides to use a tool, it generates a special message with empty content, but with structured metadata indicating the tool to be used and with what arguments.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Insertion.png" width="500">
+</p>
 
 The agent system is responsible for:
 
