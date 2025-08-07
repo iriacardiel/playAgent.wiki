@@ -10,9 +10,9 @@ This repository is an ongoing work in progress.
 
 ---
 
-![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/image.png)
+![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/DORI_Home.png)
 
 ---
 
-![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/image-1.png)
+![alt text](https://github.com/iriacardiel/playAgent/blob/main/media/DORI_Chat.png)
 
