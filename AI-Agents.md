@@ -59,9 +59,9 @@ To facilitate interaction with the LLM, the **LangChain** library has been used,
 
 The LLM is capable of **invoking tools** to generate more **accurate and relevant responses** based on user requests. These tools can include **custom functions, external services, or any component that extends the model's capabilities** beyond pure text generation.
 
-During system initialization, the **available tools are explicitly linked to the LLM**. At a high level, the LangChain library allows these tools to be registered as a list of functions. To do this, simply define each function by specifying the **explicit typing of its arguments and outputs and a descriptive documentation string** (docstring). 
+During system initialization, the **available tools are explicitly linked to the LLM**. At a high level, the LangChain library allows these tools to be registered as a list of functions. 
 
-With this information, LangChain automatically builds a **metadata dictionary** for each tool, describing its interface and functionality.
+To do this, simply define each function by specifying the **explicit typing of its arguments and outputs and a descriptive documentation string** (docstring). 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Definition.png" width="500">
