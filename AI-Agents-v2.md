@@ -89,16 +89,18 @@ Tools extend the LLM’s capabilities beyond text generation. Examples include:
 **Registration process (LangChain):**
 1. Define the function.
 2. Specify argument/output types and docstring.
-3. LangChain builds a **metadata dictionary** describing the tool.
-4. This metadata is **injected into the System Prompt** so the LLM can call it correctly.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Definition.png" width="500">
 </p>
 
+3. LangChain builds a **metadata dictionary** describing the tool.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Dictionary.png" width="500">
 </p>
+
+4. This metadata is **injected into the System Prompt** so the LLM can call it correctly.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Insertion.png" width="500">
