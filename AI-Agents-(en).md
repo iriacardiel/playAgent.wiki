@@ -24,8 +24,6 @@ This is made possible through the LLM’s ability to produce **structured output
 
 The system parses this output, executes the tool, and sends the **tool’s result** back to the LLM as a structured **tool response**.
 
-Available tools are introduced throughout this document, with full details in the [Tools Appendix](#tools).
-
 # General Architecture
 
 > We define an **AI Assistant** as the end-to-end solution comprising the **Agent System** (backend) integrated with a **chat-style user interface** (frontend).
