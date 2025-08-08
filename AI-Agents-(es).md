@@ -2,7 +2,7 @@
 
 Los **Agentes de IA** se diferencian de los **LLMs** tradicionales en dos aspectos fundamentales: **persistencia** y **capacidad de acción**.
 
-## Persistencia (Memoria)
+## Persistencia - Memoria
 
 Un Agente de IA puede gestionar el **contexto conversacional** para mantener una **memoria contextual** que le permite:
 
@@ -15,7 +15,7 @@ Cuando se alcanza ese límite, la información más antigua se pierde.
 
 En futuras versiones se incorporará **memoria a largo plazo**, permitiendo que el agente conserve conocimiento entre sesiones y logre una persistencia total.
 
-## Capacidad de acción (Herramientas)
+## Capacidad de acción - agencia 
 
 Un Agente de IA no solo debe responder, sino también **actuar** ejecutando herramientas.  
 Esto es posible gracias a que el LLM puede generar **salidas estructuradas** que incluyen:
@@ -24,10 +24,6 @@ Esto es posible gracias a que el LLM puede generar **salidas estructuradas** que
 - Los **argumentos** necesarios para su uso.  
 
 El sistema interpreta esta salida, ejecuta la herramienta y envía el **resultado** de vuelta al LLM como una **respuesta estructurada**.
-
-Las herramientas disponibles se presentan a lo largo de este documento, y se detallan en el [Apéndice de Herramientas](#tools).
-
----
 
 # Arquitectura general
 
@@ -47,8 +43,6 @@ Las herramientas disponibles se presentan a lo largo de este documento, y se det
 4. La memoria garantiza la **continuidad de la conversación**.  
 
 En las siguientes secciones se detalla la arquitectura del backend y el frontend, junto con los frameworks y librerías utilizados.
-
----
 
 # Backend
 
@@ -83,7 +77,6 @@ Se implementa con **LangChain**, que facilita:
 - Integración con Ollama.  
 - Extensión sencilla a otros modelos o servicios.
 
----
 
 ## Herramientas
 
@@ -119,7 +112,6 @@ Las herramientas amplían las capacidades del LLM más allá de la generación d
 3. El resultado se envía al LLM.  
 4. El LLM continúa la conversación utilizando la salida de la herramienta.
 
----
 
 ## Memoria
 
@@ -147,8 +139,6 @@ Cada inferencia incluye:
 - [Agent Memory.pdf](https://github.com/iriacardiel/playAgent/blob/main/media/Agent%20Memory.pdf)  
 - [Agent Memory.pptx](https://github.com/iriacardiel/playAgent/blob/main/media/Agent%20Memory.pptx)  
 - [Diagrama Draw.io](https://app.diagrams.net/#G1Th2fe_mDnsKn49gxp0HKeYTBQrXzjUQT#%7B%22pageId%22%3A%2250LRqIvkJEDwD7JDsqcG%22%7D)
-
----
 
 ## Implementación con LangGraph
 
@@ -184,8 +174,6 @@ El **Agent State**:
 - Persiste durante toda la conversación.  
 - Almacena la lista de mensajes, resultados de herramientas y datos de control de flujo.  
 - Se actualiza con cada nuevo mensaje.
-
----
 
 # Frontend
 
