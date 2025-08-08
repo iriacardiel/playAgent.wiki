@@ -27,7 +27,7 @@ El sistema interpreta esta salida, ejecuta la herramienta y envía el **resultad
 
 # Arquitectura general
 
-> Definimos un **Asistente de IA** como la solución completa que integra el **Sistema de Agente** (backend) con una **interfaz de usuario tipo chat** (frontend).
+> Definimos un **Asistente de IA** como la solución completa que integra el **Sistema Agente** (backend) con una **interfaz de usuario tipo chat** (frontend).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Architecture_logos.png" width="500">
@@ -36,7 +36,7 @@ El sistema interpreta esta salida, ejecuta la herramienta y envía el **resultad
 **Flujo de interacción**:
 
 1. El **usuario** se comunica a través del **frontend** (interfaz de chat — texto o voz).  
-2. El **Sistema de Agente** (backend) procesa la entrada utilizando:
+2. El **Sistema Agente** (backend) procesa la entrada utilizando:
    - **LLM + Herramientas** → capacidad de acción.
    - **Memoria** → persistencia.  
 3. Las herramientas permiten integrar el agente con **servicios externos**.  
