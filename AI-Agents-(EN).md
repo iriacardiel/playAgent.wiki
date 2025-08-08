@@ -76,6 +76,11 @@ Implemented with **LangChain**, enabling:
 - Ollama integration
 - Easy extension to other models/services
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/backend_llm_logos.png" width="750">
+</p>
+
+
 ## Tools
 
 Tools extend the LLM’s capabilities beyond text generation. Examples include:
