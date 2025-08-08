@@ -1,4 +1,3 @@
-:smiley:
 # AI Agents & LLMs
 
 AI Agents differ from standard LLMs in two key aspects: **persistence** and **agency**.
