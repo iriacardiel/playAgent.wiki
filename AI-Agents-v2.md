@@ -2,8 +2,6 @@
 
 AI Agents differ from standard LLMs in two key aspects: **persistence** and **agency**.
 
----
-
 ## Persistence (Memory)
 
 By managing conversational context, an AI Agent can maintain **contextual memory**, enabling:
@@ -16,8 +14,6 @@ In the current implementation, the LLM’s context is limited to the **conversat
 
 Future versions will incorporate **long-term memory** to overcome this limitation, enabling the agent to retain knowledge across sessions and achieve full persistence.
 
----
-
 ## Agency (Tools)
 
 An AI Agent must be able to **take action** by invoking tools.  
@@ -29,8 +25,6 @@ This is made possible through the LLM’s ability to produce **structured output
 The system parses this output, executes the tool, and sends the **tool’s result** back to the LLM as a structured **tool response**.
 
 Available tools are introduced throughout this document, with full details in the [Tools Appendix](#tools).
-
----
 
 # General Architecture
 
@@ -51,13 +45,9 @@ Available tools are introduced throughout this document, with full details in th
 
 The following sections detail the backend and frontend architectures, along with the frameworks and libraries used.
 
----
-
 # Backend
 
 The backend contains the main modules that define the agent’s capabilities.
-
----
 
 ## Large Language Model (LLM)
 
@@ -88,8 +78,6 @@ Implemented with **LangChain**, enabling:
 - Ollama integration
 - Easy extension to other models/services
 
----
-
 ## Tools
 
 Tools extend the LLM’s capabilities beyond text generation. Examples include:
@@ -104,13 +92,24 @@ Tools extend the LLM’s capabilities beyond text generation. Examples include:
 3. LangChain builds a **metadata dictionary** describing the tool.
 4. This metadata is **injected into the System Prompt** so the LLM can call it correctly.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Definition.png" width="500">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Dictionary.png" width="500">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Insertion.png" width="500">
+</p>
+
+
 **Execution cycle:**
 1. LLM outputs a tool call (name + arguments).
 2. The system detects the call and executes the tool.
 3. The result is sent back to the LLM.
 4. The LLM continues the conversation using the tool’s output.
-
----
 
 ## Memory
 
@@ -121,6 +120,10 @@ Each inference includes:
 - **User Messages** – inputs
 - **AI Messages** – model outputs
 - **Tool Messages** – tool execution results
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_SysPrompt_example.png" width="500">
+</p>
 
 **Limitations:**
 - Bounded by the LLM’s context window.
@@ -135,9 +138,11 @@ Each inference includes:
 - [Agent Memory.pptx](https://github.com/iriacardiel/playAgent/blob/main/media/Agent%20Memory.pptx)  
 - [Draw.io Diagram](https://app.diagrams.net/#G1Th2fe_mDnsKn49gxp0HKeYTBQrXzjUQT#%7B%22pageId%22%3A%2250LRqIvkJEDwD7JDsqcG%22%7D)
 
----
-
 ## Implementation with LangGraph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/langgraph-logo.png" width="200">
+</p>
 
 [LangGraph](https://github.com/langchain-ai/langgraph) integrates **LLMs, tools, and memory** into a graph-based workflow.
 
@@ -147,12 +152,28 @@ Each inference includes:
 3. **Tool Node** – executes tools and returns results to LLM.
 4. **END Node** – sends the final message to the frontend.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Graph_Schema.png" width="750">
+</p>
+
+- **LLM Node**: performs the inference on the LLM using the System Prompt. The System Prompt is dynamically constructed using the list of messages from the Agent State. The LLM's response is injected into the Agent State as a new AI Message. 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_LLM_Node_schema.png" width="750">
+</p>
+
+- **Tool Node**: manages the execution of tools, identifying the tool required by the LLM in the last AI Message. Both their name and their arguments are extracted from it. The execution of the tool results in a new Tool Message that is injected into the Agent State.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/Agent_Tool_Node_schema.png" width="750">
+</p>
+
+
 The **Agent State**:
 - Persists throughout the conversation.
 - Stores variables like the message list, tool results, and control flow data.
 - Is updated with each new message.
 
----
 
 # Frontend
 
@@ -170,6 +191,8 @@ The frontend uses [LangGraph Agent Chat UI](https://github.com/langchain-ai/agen
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Home.png" width="750">
 </p>
+
+---
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/DORI_Chat.png" width="750">
