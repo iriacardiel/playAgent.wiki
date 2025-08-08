@@ -1,3 +1,5 @@
+¡Bienvenid@ a la wiki!
+
 # Agentes de IA y LLMs
 
 Los **Agentes de IA** se diferencian de los **LLMs** tradicionales en dos aspectos fundamentales: **persistencia** y **capacidad de acción**.
