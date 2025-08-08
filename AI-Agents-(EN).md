@@ -179,6 +179,10 @@ The **Agent State**:
 
 The frontend uses [LangGraph Agent Chat UI](https://github.com/langchain-ai/agent-chat-ui) — a **React + Next.js** app designed for LangGraph agents.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/frontend_logos.png" width="750">
+</p>
+
 **Integration:**
 - **LangGraph SDK** – API communication.
 - **Next.js API Passthrough** – request proxy.
