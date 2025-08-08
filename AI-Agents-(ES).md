@@ -75,8 +75,11 @@ Se implementa con **LangChain**, que facilita:
 - Manejo estandarizado de mensajes.  
 - Construcción del *System Prompt*.  
 - Integración con Ollama.  
-- Extensión sencilla a otros modelos o servicios.
+- Extensión sencilla a otros modelos o servidores de modelos.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iriacardiel/playAgent/main/media/backend_llm_logos.png" width="750">
+</p>
 
 ## Herramientas
 
